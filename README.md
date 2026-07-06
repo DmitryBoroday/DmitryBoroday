@@ -5,7 +5,7 @@ Analytical Full-Stack Engineer specializing in the **MERN ecosystem (MongoDB, Ex
 
 - 💼 **Looking for:** Senior Full-Stack / MERN / Frontend Positions
 - 📍 **Location:** Belgrade, Serbia (Open to Local & Global Remote)
-- 🌐 **Portfolio & Bio:** https://vercel.app
+- 🌐 **Portfolio & Bio:** https://ssg-bio.vercel.app/
 
 ### 🛠️ Tech Stack & Skills
 - **Frontend:** React, Next.js, Redux Toolkit, Zustand, TypeScript, Tailwind CSS
